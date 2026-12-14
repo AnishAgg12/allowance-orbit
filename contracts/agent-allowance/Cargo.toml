@@ -1,0 +1,15 @@
+[package]
+name = "agent-allowance"
+version = "0.1.0"
+edition = "2021"
+license = "MIT"
+description = "Soroban allowance vault that lets an AI agent pay for services within owner-set limits"
+
+[lib]
+crate-type = ["cdylib", "rlib"]
+
+[dependencies]
+soroban-sdk = { workspace = true }
+
+[dev-dependencies]
+soroban-sdk = { workspace = true, features = ["testutils"] }
